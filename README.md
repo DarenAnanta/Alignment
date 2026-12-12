@@ -1,16 +1,18 @@
-# alignment
+# Flutter Alignment Practice
 
-A new Flutter project.
+A weather card layout used to practise alignment in `Row` and `Column`.
 
-## Getting Started
+Part of my Mobile Programming practicum exercises.
 
-This project is a starting point for a Flutter application.
+## What it covers
 
-A few resources to get you started if this is your first Flutter project:
+- `MainAxisAlignment` and `CrossAxisAlignment`
+- Reusable helper widget for each forecast column
+- Spacing with `SizedBox`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
